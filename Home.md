@@ -13,3 +13,5 @@ Khách hàng sử dụng các công cụ tìm kiếm thông tin như google đ�
 Một hệ thống website về kỹ thuật phải đáp ứng được tối thiểu các tiêu chí trên, <b><a href="http://vinas.vn/thiet-ke-seo-website-bat-dong-san-nha-dat">thiết kế website nhà đất</a> - bất động sản</b> cũng như thiêt kế website các loại hình dịch vụ khác phải ưu tiên cho việc marketing online lên hàng đầu.
 
 ![thiet ke website bat dong san](http://vinas.vn/Content/RE/main/images/banner-bg.jpg)
+
+<i>Xem thêm hệ thống <a href="https://github.com/nhahang/phan-mem-quan-ly-nha-hang/wiki/Thi%E1%BA%BFt-k%E1%BA%BF-website-nh%C3%A0-h%C3%A0ng">thiết kế website nhà hàng</a></i>
